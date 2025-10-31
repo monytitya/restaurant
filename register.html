@@ -79,11 +79,8 @@
         </div>
     </div>
     <script>
-
-        //Register
         document.getElementById('registerForm').addEventListener('submit', function (e) {
             e.preventDefault();
-
             const fullName = document.getElementById('fullName').value.trim();
             const email = document.getElementById('email').value.trim();
             const phone = document.getElementById('phone').value.trim();
@@ -120,7 +117,7 @@
 
             users.push({ fullName, email, phone, password });
             localStorage.setItem('users', JSON.stringify(users));
-            alert('✅ Registration successful! You can now login.');
+            alert('Registration successful!');
             window.location.href = 'login.html';
         });
 

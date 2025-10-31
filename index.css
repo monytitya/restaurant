@@ -1,23 +1,54 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap');
-
  body {
             font-family: 'Poppins', sans-serif;
             background: #f8f9fa;
             overflow-x: hidden;
             position: relative;
-        }
-/* 
-About cheff */
-
-
-        * {
+}
+ * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-        }
+ }
+/* auto type */
+.hero-section {
+                background-image: url('./image/hero.webp');
+                background-size: cover;
+                background-position: center;
+                height: 100vh;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                text-align: center;
+                color: white;
+                position: relative;
+            }
 
+            .hero-section::before {
+                content: '';
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background: rgba(0, 0, 0, 0.4);
+                z-index: 0;
+            }
 
+            .hero-content {
+                position: relative;
+                z-index: 1;
+            }
+
+            .hero-content h1 {
+                font-size: 2.5rem;
+                margin-bottom: 1rem;
+            }
+
+            .hero-content p {
+                font-size: 1.2rem;
+                margin-bottom: 1.5rem;
+            }
 .products-section .product-card {
   background: #fff;
   border-radius: 8px;
@@ -72,11 +103,6 @@ About cheff */
     transform: scale(1.05);
   }
 }
-
-/* ===========================
-   HEADER & NAVBAR STYLES
-   =========================== */
-
 .main-header {
   animation: slideDown 0.6s ease-out;
   transition: all 0.3s ease;
@@ -97,7 +123,6 @@ About cheff */
   color: #dc3545 !important;
 }
 
-/* Navigation menu items animation */
 .nav-menu {
   display: flex;
   gap: 1.5rem;
@@ -141,7 +166,6 @@ About cheff */
   width: 100%;
 }
 
-/* Navigation icons animation */
 .nav-icon {
   transition: all 0.3s ease;
 }
@@ -155,7 +179,7 @@ About cheff */
   transition: all 0.3s ease;
 }
 
-/* Navigation buttons animation */
+
 .nav-btn {
   transition: all 0.3s ease;
   position: relative;
@@ -248,10 +272,6 @@ About cheff */
   visibility: visible;
 }
 
-/* ===========================
-   HERO SLIDER STYLES
-   =========================== */
-
 .hero-slider {
   width: 100%;
   height: 600px;
@@ -329,9 +349,6 @@ About cheff */
   box-shadow: 0 6px 20px rgba(220, 53, 69, 0.4);
 }
 
-/* ===========================
-   PROMO CARDS STYLES
-   =========================== */
 
 .promo-card {
   position: relative;
@@ -377,9 +394,6 @@ About cheff */
   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
 }
 
-/* ===========================
-   PRODUCT CARDS STYLES
-   =========================== */
 
 .product-card {
   background: white;
@@ -447,9 +461,6 @@ About cheff */
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
 }
 
-/* ===========================
-   DISH CARDS STYLES
-   =========================== */
 
 .section-title {
   text-align: center;
@@ -580,9 +591,6 @@ About cheff */
   box-shadow: 0 5px 15px rgba(220, 53, 69, 0.4);
 }
 
-/* ===========================
-   RESPONSIVE STYLES
-   =========================== */
 
 @media (max-width: 991px) {
   .nav-menu {
@@ -618,10 +626,6 @@ About cheff */
   }
 }
 
-/* ===========================
-   SCROLL ANIMATIONS
-   =========================== */
-
 .fade-in {
   opacity: 0;
   transform: translateY(30px);
@@ -633,9 +637,6 @@ About cheff */
   transform: translateY(0);
 }
 
-/* ===========================
-   LOADING ANIMATION
-   =========================== */
 
 @keyframes shimmer {
   0% {
@@ -651,10 +652,6 @@ About cheff */
   background: linear-gradient(to right, #f0f0f0 4%, #e0e0e0 25%, #f0f0f0 36%);
   background-size: 1000px 100%;
 }
-
-
-
-/* Clien Say like this  */
         .testimonial-section {
             padding: 50px 0;
         }
@@ -663,7 +660,7 @@ About cheff */
             margin-bottom: 40px;
         }
         .section-header p {
-            color: #ff9900; /* Color for the "Testimonial" text */
+            color: #ff9900; 
             font-style: italic;
             margin-bottom: 5px;
             font-size: 1.1rem;
@@ -674,50 +671,49 @@ About cheff */
             color: #212529;
         }
 
-        /* Testimonial Card Styling */
+   
         .testimonial-card {
             background-color: white;
             padding: 30px;
             border-radius: 10px;
             box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
-            margin: 15px; /* Spacing between cards */
-            transition: all 0.3s ease; /* For hover effect */
-            min-height: 280px; /* Ensure consistent height */
+            margin: 15px; 
+            transition: all 0.3s ease; 
+            min-height: 280px; 
             display: flex;
             flex-direction: column;
             justify-content: space-between;
         }
-        /* Style for the central orange card */
+
         .testimonial-card.bg-orange {
             background-color: #ff9900 !important;
             color: white;
             box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
         }
 
-        /* Hover Animation */
+
         .testimonial-card:hover {
-            transform: translateY(-5px); /* Lift the card slightly */
-            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1); /* Stronger shadow on hover */
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1); 
         }
-        /* Specific hover for the orange card */
+        
         .testimonial-card.bg-orange:hover {
             box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
         }
 
-        /* Quote Icon Styling */
+      
         .quote-icon {
             font-size: 2.5rem;
             line-height: 1;
             margin-bottom: 10px;
-            color: #ff9900; /* Default quote color */
-            font-family: Arial, sans-serif; /* For better quote character rendering */
+            color: #ff9900; 
+            font-family: Arial, sans-serif; 
             font-weight: 900;
         }
         .testimonial-card.bg-orange .quote-icon {
-            color: white; /* White quote for orange card */
+            color: white; 
         }
 
-        /* Client Info Styling */
         .client-info {
             display: flex;
             align-items: center;
@@ -744,12 +740,11 @@ About cheff */
             opacity: 0.7;
         }
         .testimonial-card.bg-orange .client-profession {
-            opacity: 1; /* Keep profession visible on orange card */
+            opacity: 1;
         }
 
-        /* Carousel Indicator Customization */
         .carousel-indicators {
-            position: static; /* Move indicators below the content */
+            position: static; 
             margin-top: 40px;
             margin-bottom: 0;
         }
@@ -757,25 +752,21 @@ About cheff */
             width: 12px;
             height: 12px;
             border-radius: 50%;
-            background-color: #ff9900; /* Dot color */
-            opacity: 0.3; /* Inactive dot opacity */
+            background-color: #ff9900; 
+            opacity: 0.3; 
             border: none;
             margin: 0 5px;
             transition: opacity 0.3s ease;
         }
         .carousel-indicators .active {
-            opacity: 1; /* Active dot opacity */
-            background-color: #ff9900; /* Active dot color */
+            opacity: 1; 
+            background-color: #ff9900;
         }
 
-        /* Hide carousel controls (arrows) since we only want dots */
+       
         .carousel-control-prev, .carousel-control-next {
             display: none;
         }
-
-
-/* Cheff */
-
 .chef-card {
       background: #fff;
       border-radius: 12px;
@@ -871,7 +862,103 @@ About cheff */
       margin-top: 10px;
     }
 
-    /* Product Card Hover */
+ .food-section {
+            padding: 80px 0;
+            overflow: hidden;
+        }
+
+        .food-text {
+            animation: fadeInUp 1s ease forwards;
+        }
+
+        .food-text h2 {
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #2c2c2c;
+        }
+
+        .food-text p {
+            color: #555;
+            margin-bottom: 20px;
+            line-height: 1.7;
+        }
+
+        .food-text ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .food-text ul li {
+            margin-bottom: 10px;
+            font-size: 1rem;
+            color: #444;
+        }
+
+        .food-text ul li::before {
+            content: "✔";
+            color: #d63b3b;
+            font-weight: bold;
+            margin-right: 8px;
+        }
+
+        .btn-learn {
+            background-color: #d63b3b;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            padding: 10px 20px;
+            transition: background-color 0.3s;
+        }
+
+        .btn-learn:hover {
+            background-color: #b82e2e;
+        }
+
+        .food-images {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            grid-gap: 15px;
+            animation: fadeInUp 1s ease forwards;
+        }
+
+        .food-images img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: transform 0.8s ease, filter 0.5s ease;
+        }
+
+        .food-images img:hover {
+            transform: scale(1.08);
+            filter: brightness(80%);
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .food-images {
+                grid-template-columns: 1fr;
+            }
+
+            .food-section {
+                padding: 50px 0;
+            }
+
+            .food-text h2 {
+                font-size: 1.6rem;
+            }
+        }
 .product-card {
   transition: all 0.35s ease;
   background: #fff;
@@ -881,7 +968,7 @@ About cheff */
   box-shadow: 0 10px 25px rgba(0,0,0,0.15);
 }
 
-/* Image Zoom on Hover */
+
 .product-image-wrapper {
   position: relative;
   overflow: hidden;
@@ -894,7 +981,7 @@ About cheff */
   transform: scale(1.08);
 }
 
-/* Button Hover Glow */
+
 .product-card .btn-dark {
   transition: all 0.3s ease;
   border-radius: 30px;
@@ -906,7 +993,6 @@ About cheff */
   transform: scale(1.03);
 }
 
-/* Badge Glow Effect */
 .product-card .badge {
   font-size: 0.75rem;
   box-shadow: 0 2px 6px rgba(0,0,0,0.15);
@@ -918,7 +1004,7 @@ About cheff */
   50% { transform: scale(1.1); opacity: 0.85; }
 }
 .product-card.featured {
-  border: 2px solid #ffc107; /* gold highlight */
+  border: 2px solid #ffc107; 
 }
 
 .product-card.featured:hover {

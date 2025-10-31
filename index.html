@@ -11,6 +11,8 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="index.css">
+    <!-- Typed.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
 </head>
 
 <body>
@@ -23,7 +25,7 @@
                         <span class="navbar-toggler-icon"></span>
                     </button>
 
-                    <a class="navbar-brand fw-bold fs-3" href="#">THEA SHOP</a>
+                    <a class="navbar-brand fw-bold fs-3" href="#">🍽Restaurant</a>
 
                     <div class="d-flex align-items-center gap-3 order-lg-3">
                         <button class="btn btn-link text-dark p-0 nav-icon" type="button">
@@ -47,8 +49,7 @@
                     <div class="collapse navbar-collapse" id="navbarNav">
                         <div class="d-flex gap-3 ms-auto nav-menu">
                             <a href="index.html" class="text-decoration-none text-dark small nav-link-item">Home</a>
-                            <a href="chef.html" class="text-decoration-none text-dark small nav-link-item">About
-                                chef</a>
+                            <a href="chef.html" class="text-decoration-none text-dark small nav-link-item">About</a>
                             <a href="./contact.html"
                                 class="text-decoration-none text-dark small nav-link-item">Contact</a>
                             <a href="./service.html"
@@ -88,68 +89,52 @@
             </div>
         </div>
     </div>
-    <section class="hero-slider">
-        <div class="swiper swiper1">
-            <div class="swiper-wrapper">
-                <div class="swiper-slide slide-left" style="background-image: url('./image/slide1.jpg');">
-                    <div class="slide-content">
-                        <h2>Welcome to Delizioso</h2>
-                        <p>Experience fine dining with an Italian touch.</p>
-                        <button class="btn">Explore Menu</button>
-                    </div>
-                </div>
-                <div class="swiper-slide slide-right" style="background-image: url('./image/slide1.jpg');">
-                    <div class="slide-content">
-                        <h2>Chef's Special</h2>
-                        <p>Crafted by our world-class chefs with passion.</p>
-                        <button class="add-btn">Meet the Chef</button>
-                    </div>
-                </div>
-
-                <!-- Slide 3 (Left-aligned content) -->
-                <div class="swiper-slide slide-left" style="background-image: url('./image/slide1.jpg');">
-                    <div class="slide-content">
-                        <h2>Reserve Your Table</h2>
-                        <p>Enjoy an unforgettable dining experience today.</p>
-                        <button class="btn">Book Now</button>
-                    </div>
-                </div>
-
-            </div>
-
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1><span id="auto-type"></span></h1>
+            <p>Experience fine dining with an Italian touch.</p>
+            <button class="btn">Explore Menu</button>
         </div>
     </section>
 
     <section class="container py-5">
         <div class="row g-3">
 
-            <div class="col-md-6">
-                <div class="promo-card" style="height: 100%;">
-                    <img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=800&h=600&fit=crop"
-                        alt="Most Popular Burger">
+            <div class="col-md-4">
+                <div class="promo-card" style="height: 80%;">
+                    <img src="./image/section-sille.jpg" alt="Most Popular Burger">
                     <div class="promo-overlay">
                         <h6>TRY IT OUT TODAY</h6>
-                        <h3>MOST POPULAR BURGER</h3>
+                        <h2>MOST POPULAR STACK</h2>
                     </div>
                 </div>
             </div>
 
 
-            <div class="col-md-6 d-flex flex-column gap-3">
+            <div class="col-md-4 d-flex flex-column gap-2">
                 <div class="promo-card flex-fill">
-                    <img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=800&h=600&fit=crop"
-                        alt="More Fun More Taste">
+                    <img src="./image/burgger.jpg" alt="More Fun More Taste">
                     <div class="promo-overlay">
                         <h6>TRY IT OUT TODAY</h6>
-                        <h3>MORE FUN<br>MORE TASTE</h3>
+                        <h2>MOST POPULAR DRINK</h2>
                     </div>
                 </div>
                 <div class="promo-card flex-fill">
-                    <img src="https://images.unsplash.com/photo-1565958011705-44e211b15b1f?w=800&h=400&fit=crop"
-                        alt="Fresh & Chili">
+                    <img src="./image/s-slide3.jpg" alt="Fresh & Chili">
                     <div class="promo-overlay">
                         <h6>TRY IT OUT TODAY</h6>
-                        <h3>FRESH & CHILI</h3>
+                        <h2>MOST POPULAR STACK</h2>
+                    </div>
+                </div>
+
+
+            </div>
+            <div class="col-md-4">
+                <div class="promo-card" style="height: 80%;">
+                    <img src="./image/rice.jpg" alt="Most Popular Burger">
+                    <div class="promo-overlay">
+                        <h6>TRY IT OUT TODAY</h6>
+                        <h2>MOST POPULAR STACK</h2>
                     </div>
                 </div>
             </div>
@@ -169,8 +154,7 @@
                 <div class="col-6 col-md-3">
                     <div class="product-card p-3 text-center border rounded shadow-sm position-relative">
                         <span class="badge bg-danger position-absolute top-0 start-0 m-2">-30%</span>
-                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&h=400&fit=crop"
-                            alt="Classic Caesar Salad" class="img-fluid rounded mb-3"
+                        <img src="image/section1-cart2.jpeg" alt="Classic Caesar Salad" class="img-fluid rounded mb-3"
                             style="height: 300px; object-fit: cover; width: 100%;">
                         <div class="d-flex justify-content-center gap-2 mb-2">
                             <span class="text-danger fw-bold">$8.99</span>
@@ -178,8 +162,7 @@
                         </div>
                         <h6 class="mb-2">Classic Caesar Salad</h6>
                         <button class="btn btn-sm btn-dark add-to-cart" data-name="Classic Caesar Salad"
-                            data-price="8.99"
-                            data-image="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&h=400&fit=crop">
+                            data-price="8.99" data-image="image/section1-cart2.jpeg">
                             🛒 Add to Cart
                         </button>
                     </div>
@@ -189,8 +172,7 @@
                 <div class="col-6 col-md-3">
                     <div class="product-card p-3 text-center border rounded shadow-sm position-relative">
                         <span class="badge bg-danger position-absolute top-0 start-0 m-2">-25%</span>
-                        <img src="https://images.unsplash.com/photo-1604909053002-f9ad64d1da0d?w=400&h=400&fit=crop"
-                            alt="Grilled Chicken Wrap" class="img-fluid rounded mb-3"
+                        <img src="image/section1-cart1.webp" alt="Grilled Chicken Wrap" class="img-fluid rounded mb-3"
                             style="height: 300px; object-fit: cover; width: 100%;">
                         <div class="d-flex justify-content-center gap-2 mb-2">
                             <span class="text-danger fw-bold">$9.99</span>
@@ -198,8 +180,7 @@
                         </div>
                         <h6 class="mb-2">Grilled Chicken Wrap</h6>
                         <button class="btn btn-sm btn-dark add-to-cart" data-name="Grilled Chicken Wrap"
-                            data-price="9.99"
-                            data-image="https://images.unsplash.com/photo-1604909053002-f9ad64d1da0d?w=400&h=400&fit=crop">
+                            data-price="9.99" data-image="image/section1-cart1.webp">
                             🛒 Add to Cart
                         </button>
                     </div>
@@ -209,17 +190,15 @@
                 <div class="col-6 col-md-3">
                     <div class="product-card p-3 text-center border rounded shadow-sm position-relative">
                         <span class="badge bg-danger position-absolute top-0 start-0 m-2">-20%</span>
-                        <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=400&h=400&fit=crop"
-                            alt="Truffle Mushroom Pasta" class="img-fluid rounded mb-3"
-                            style="height: 300px; object-fit: cover; width: 100%;">
+                        <img src="./image/section1-cart3.jpeg" alt="Truffle Mushroom Pasta"
+                            class="img-fluid rounded mb-3" style="height: 300px; object-fit: cover; width: 100%;">
                         <div class="d-flex justify-content-center gap-2 mb-2">
                             <span class="text-danger fw-bold">$14.39</span>
                             <span class="text-muted text-decoration-line-through small">$17.99</span>
                         </div>
                         <h6 class="mb-2">Truffle Mushroom Pasta</h6>
                         <button class="btn btn-sm btn-dark add-to-cart" data-name="Truffle Mushroom Pasta"
-                            data-price="14.39"
-                            data-image="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=400&h=400&fit=crop">
+                            data-price="14.39" data-image="./image/section1-cart3.jpeg">
                             🛒 Add to Cart
                         </button>
                     </div>
@@ -229,17 +208,15 @@
                 <div class="col-6 col-md-3">
                     <div class="product-card p-3 text-center border rounded shadow-sm position-relative">
                         <span class="badge bg-danger position-absolute top-0 start-0 m-2">-35%</span>
-                        <img src="https://images.unsplash.com/photo-1562967914-608f82629710?w=400&h=400&fit=crop"
-                            alt="Premium Sushi Platter" class="img-fluid rounded mb-3"
-                            style="height: 300px; object-fit: cover; width: 100%;">
+                        <img src="./image/section1-cart4.webp" alt="Premium Sushi Platter"
+                            class="img-fluid rounded mb-3" style="height: 300px; object-fit: cover; width: 100%;">
                         <div class="d-flex justify-content-center gap-2 mb-2">
                             <span class="text-danger fw-bold">$16.24</span>
                             <span class="text-muted text-decoration-line-through small">$24.99</span>
                         </div>
                         <h6 class="mb-2">Premium Sushi Platter</h6>
                         <button class="btn btn-sm btn-dark add-to-cart" data-name="Premium Sushi Platter"
-                            data-price="16.24"
-                            data-image="https://images.unsplash.com/photo-1562967914-608f82629710?w=400&h=400&fit=crop">
+                            data-price="16.24" data-image="./image/section1-cart4.webp">
                             🛒 Add to Cart
                         </button>
                     </div>
@@ -249,16 +226,15 @@
                 <div class="col-6 col-md-3">
                     <div class="product-card p-3 text-center border rounded shadow-sm position-relative">
                         <span class="badge bg-danger position-absolute top-0 start-0 m-2">-15%</span>
-                        <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=400&h=400&fit=crop"
-                            alt="Avocado Toast" class="img-fluid rounded mb-3"
+                        <img src="./image/section1-cart5.jpg" alt="Avocado Toast" class="img-fluid rounded mb-3"
                             style="height: 300px; object-fit: cover; width: 100%;">
                         <div class="d-flex justify-content-center gap-2 mb-2">
                             <span class="text-danger fw-bold">$6.79</span>
                             <span class="text-muted text-decoration-line-through small">$7.99</span>
                         </div>
-                        <h6 class="mb-2">Avocado Toast</h6>
+                        <h6 class="mb-2">Fried Chicken</h6>
                         <button class="btn btn-sm btn-dark add-to-cart" data-name="Avocado Toast" data-price="6.79"
-                            data-image="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=400&h=400&fit=crop">
+                            data-image="./image/section1-cart5.jpg  ">
                             🛒 Add to Cart
                         </button>
                     </div>
@@ -268,8 +244,7 @@
                 <div class="col-6 col-md-3">
                     <div class="product-card featured p-3 text-center border rounded shadow-sm position-relative">
                         <span class="badge bg-danger position-absolute top-0 start-0 m-2">-10%</span>
-                        <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=400&h=400&fit=crop"
-                            alt="Beef Burger" class="img-fluid rounded mb-3"
+                        <img src="/image/section1-cart6.jpg" alt="Beef Burger" class="img-fluid rounded mb-3"
                             style="height: 300px; object-fit: cover; width: 100%;">
                         <div class="d-flex justify-content-center gap-2 mb-2">
                             <span class="text-danger fw-bold">$10.79</span>
@@ -277,7 +252,7 @@
                         </div>
                         <h6 class="mb-2">Beef Burger</h6>
                         <button class="btn btn-sm btn-dark add-to-cart" data-name="Beef Burger" data-price="10.79"
-                            data-image="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=400&h=400&fit=crop">
+                            data-image="/image/section1-cart6.jpg">
                             🛒 Add to Cart
                         </button>
                     </div>
@@ -287,8 +262,7 @@
                 <div class="col-6 col-md-3">
                     <div class="product-card p-3 text-center border rounded shadow-sm position-relative">
                         <span class="badge bg-danger position-absolute top-0 start-0 m-2">-18%</span>
-                        <img src="https://images.unsplash.com/photo-1590080875831-1b96e8b3fba2?w=400&h=400&fit=crop"
-                            alt="Vegan Bowl" class="img-fluid rounded mb-3"
+                        <img src="./image/section1-cart7.jpg" alt="Vegan Bowl" class="img-fluid rounded mb-3"
                             style="height: 300px; object-fit: cover; width: 100%;">
                         <div class="d-flex justify-content-center gap-2 mb-2">
                             <span class="text-danger fw-bold">$11.47</span>
@@ -296,7 +270,7 @@
                         </div>
                         <h6 class="mb-2">Vegan Power Bowl</h6>
                         <button class="btn btn-sm btn-dark add-to-cart" data-name="Vegan Power Bowl" data-price="11.47"
-                            data-image="https://images.unsplash.com/photo-1590080875831-1b96e8b3fba2?w=400&h=400&fit=crop">
+                            data-image="./image/section1-cart7.jpg">
                             🛒 Add to Cart
                         </button>
                     </div>
@@ -306,26 +280,17 @@
                 <div class="col-6 col-md-3">
                     <div class="product-card featured p-3 text-center border rounded shadow-sm position-relative">
                         <span class="badge bg-danger position-absolute top-0 start-0 m-2">-22%</span>
-
-                        <!-- 🖼 Product Image -->
                         <div class="product-image-wrapper mb-3 rounded overflow-hidden">
-                            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&h=400&fit=crop"
-                                alt="Coffee Latte" class="product-image img-fluid w-100"
-                                style="height: 300px; object-fit: cover;">
+                            <img src="./image/section1-cart9.jpg" alt="Coffee Latte"
+                                class="product-image img-fluid w-100" style="height: 300px; object-fit: cover;">
                         </div>
-
-                        <!-- 💰 Price -->
                         <div class="d-flex justify-content-center gap-2 mb-2">
                             <span class="text-danger fw-bold">$3.89</span>
                             <span class="text-muted text-decoration-line-through small">$4.99</span>
                         </div>
-
-                        <!-- ☕ Name -->
-                        <h6 class="mb-3">Coffee Latte</h6>
-
-                        <!-- 🛒 Add to Cart -->
-                        <button class="btn btn-dark btn-sm add-to-cart w-100" data-name="Coffee Latte" data-price="3.89"
-                            data-image="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&h=400&fit=crop">
+                        <h6 class="mb-3">Ground Beef</h6>
+                        <button class="btn btn-dark btn-sm add-to-cart " data-name="Coffee Latte" data-price="3.89"
+                            data-image="./image/section1-cart9.jpg">
                             🛒 Add to Cart
                         </button>
                     </div>
@@ -334,170 +299,6 @@
             </div>
         </div>
     </section>
-
-    <div class="container py-5">
-        <h2 class="section-title">Popular Dish</h2>
-        <div class="row g-4">
-            <div class="col-lg-3 col-md-6">
-                <div class="dish-card">
-                    <div class="dish-image-wrapper">
-                        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&h=400&fit=crop"
-                            alt="Fresh and Health Salad" class="dish-image">
-                    </div>
-                    <h3 class="dish-name">Fresh and Health Salad</h3>
-                    <div class="rating">
-                        <i class="bi bi-star-fill text-warning"></i>
-                        <span>4.6 reviews</span>
-                    </div>
-                    <div class="price-wrapper">
-                        <span class="dish-price">$2.65</span>
-                        <button class="add-btn">
-                            <i class="bi bi-cart-plus"></i>
-                        </button>
-                    </div>
-                </div>
-            </div>
-            <div class="col-lg-3 col-md-6">
-                <div class="dish-card active">
-                    <div class="dish-image-wrapper">
-                        <img src="./image/e698b222116bdfb0d3bed2b71fc5c924.jpg" alt="Chicken Hot Pot"
-                            class="dish-image">
-                    </div>
-                    <h3 class="dish-name">Chicken Hot Pot</h3>
-                    <div class="rating">
-                        <i class="bi bi-star-fill text-warning"></i>
-                        <span>4.6 reviews</span>
-                    </div>
-                    <div class="price-wrapper">
-                        <span class="dish-price">$2.65</span>
-                        <button class="add-btn">
-                            <i class="bi bi-cart-plus"></i> Buy now
-                        </button>
-                    </div>
-                </div>
-            </div>
-            <div class="col-lg-3 col-md-6">
-                <div class="dish-card">
-                    <div class="dish-image-wrapper">
-                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&h=400&fit=crop"
-                            alt="Crunchy Cashew Salad" class="dish-image">
-                    </div>
-                    <h3 class="dish-name">Crunchy Cashew Salad</h3>
-                    <div class="rating">
-                        <i class="bi bi-star-fill text-warning"></i>
-                        <span>4.6 reviews</span>
-                    </div>
-                    <div class="price-wrapper">
-                        <span class="dish-price">$2.65</span>
-                        <button class="add-btn">
-                            <i class="bi bi-cart-plus"></i>
-                        </button>
-                    </div>
-                </div>
-            </div>
-            <div class="col-lg-3 col-md-6">
-                <div class="dish-card">
-                    <div class="dish-image-wrapper">
-                        <img src="https://images.unsplash.com/photo-1551782450-17144efb9c50?w=400&h=400&fit=crop"
-                            alt="Sesame Noodles" class="dish-image">
-                    </div>
-                    <h3 class="dish-name">Sesame Noodles</h3>
-                    <div class="rating">
-                        <i class="bi bi-star-fill text-warning"></i>
-                        <span>4.6 reviews</span>
-                    </div>
-                    <div class="price-wrapper">
-                        <span class="dish-price">$2.65</span>
-                        <button class="add-btn">
-                            <i class="bi bi-cart-plus"></i>
-                        </button>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-
-    <section class="products-section">
-        <div class="container">
-            <div class="d-flex justify-content-between align-items-center mb-2">
-                <a href="#" class="text-decoration-none text-dark fw-semibold">View All</a>
-            </div>
-
-            <div class="row g-4">
-                <div class="col-6 col-md-3">
-                    <div class="product-card">
-                        <div class="position-relative">
-                            <span class="badge bg-danger position-absolute top-0 start-0 m-2">-40%</span>
-                            <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=400&h=400&fit=crop"
-                                alt="Ribeye Steak" class="w-100 product-img">
-                        </div>
-                        <div class="p-3">
-                            <div class="d-flex gap-2 mb-2">
-                                <span class="text-danger fw-bold">$26.99</span>
-                                <span class="text-muted text-decoration-line-through small">$44.99</span>
-                            </div>
-                            <h6 class="mb-2">Prime Ribeye Steak</h6>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-6 col-md-3">
-                    <div class="product-card">
-                        <div class="position-relative">
-                            <span class="badge bg-danger position-absolute top-0 start-0 m-2">-25%</span>
-                            <img src="https://images.unsplash.com/photo-1625944230945-1b7dd3b949ab?w=400&h=400&fit=crop"
-                                alt="Lobster" class="w-100 product-img">
-                        </div>
-                        <div class="p-3">
-                            <div class="d-flex gap-2 mb-2">
-                                <span class="text-danger fw-bold">$32.99</span>
-                                <span class="text-muted text-decoration-line-through small">$43.99</span>
-                            </div>
-                            <h6 class="mb-2">Grilled Lobster Tail</h6>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-6 col-md-3">
-                    <div class="product-card">
-                        <div class="position-relative">
-                            <span class="badge bg-danger position-absolute top-0 start-0 m-2">-30%</span>
-                            <img src="https://images.unsplash.com/photo-1571997478779-2adcbbe9ab2f?w=400&h=400&fit=crop"
-                                alt="Salmon" class="w-100 product-img">
-                        </div>
-                        <div class="p-3">
-                            <div class="d-flex gap-2 mb-2">
-                                <span class="text-danger fw-bold">$18.89</span>
-                                <span class="text-muted text-decoration-line-through small">$26.99</span>
-                            </div>
-                            <h6 class="mb-2">Pan-Seared Salmon</h6>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-6 col-md-3">
-                    <div class="product-card">
-                        <div class="position-relative">
-                            <span class="badge bg-danger position-absolute top-0 start-0 m-2">-20%</span>
-                            <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=400&h=400&fit=crop"
-                                alt="Risotto" class="w-100 product-img">
-                        </div>
-                        <div class="p-3">
-                            <div class="d-flex gap-2 mb-2">
-                                <span class="text-danger fw-bold">$15.19</span>
-                                <span class="text-muted text-decoration-line-through small">$18.99</span>
-                            </div>
-                            <h6 class="mb-2">Truffle Mushroom Risotto</h6>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-
     <section class="products-section py-5 bg-light">
         <div class="container">
             <div class="d-flex justify-content-between align-items-center mb-4">
@@ -507,146 +308,191 @@
 
             <div class="row g-4">
                 <div class="col-6 col-md-3">
-                    <div class="product-card">
-                        <div class="position-relative">
-                            <span class="badge bg-danger position-absolute top-0 start-0 m-2">-25%</span>
-                            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&h=400&fit=crop"
-                                alt="Tiramisu" class="w-100 product-img">
+                    <div class="product-card featured p-3 text-center border rounded shadow-sm position-relative">
+                        <span class="badge bg-danger position-absolute top-0 start-0 m-2">-22%</span>
+                        <div class="product-image-wrapper mb-3 rounded overflow-hidden">
+                            <img src="./image/sweet-cart.jpeg" alt="Coffee Latte" class="product-image img-fluid w-100"
+                                style="height: 300px; object-fit: cover;">
                         </div>
-                        <div class="p-3">
-                            <div class="d-flex gap-2 mb-2">
-                                <span class="text-danger fw-bold">$6.74</span>
-                                <span class="text-muted text-decoration-line-through small">$8.99</span>
-                            </div>
-                            <h6 class="mb-2">Classic Tiramisu</h6>
+                        <div class="d-flex justify-content-center gap-2 mb-2">
+                            <span class="text-danger fw-bold">$3.89</span>
+                            <span class="text-muted text-decoration-line-through small">$4.99</span>
                         </div>
+                        <h6 class="mb-3">Cakes</h6>
+                        <button class="btn btn-dark btn-sm add-to-cart " data-name="Coffee Latte" data-price="3.89"
+                            data-image="./image/sweet-cart.jpeg">
+                            🛒 Add to Cart
+                        </button>
                     </div>
                 </div>
 
                 <div class="col-6 col-md-3">
-                    <div class="product-card">
-                        <div class="position-relative">
-                            <span class="badge bg-danger position-absolute top-0 start-0 m-2">-30%</span>
-                            <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=400&h=400&fit=crop"
-                                alt="Cheesecake" class="w-100 product-img">
+                    <div class="product-card featured p-3 text-center border rounded shadow-sm position-relative">
+                        <span class="badge bg-danger position-absolute top-0 start-0 m-2">-22%</span>
+                        <div class="product-image-wrapper mb-3 rounded overflow-hidden">
+                            <img src="./image/sweeting1.jpg" alt="Coffee Latte" class="product-image img-fluid w-100"
+                                style="height: 300px; object-fit: cover;">
                         </div>
-                        <div class="p-3">
-                            <div class="d-flex gap-2 mb-2">
-                                <span class="text-danger fw-bold">$5.59</span>
-                                <span class="text-muted text-decoration-line-through small">$7.99</span>
-                            </div>
-                            <h6 class="mb-2">NY Style Cheesecake</h6>
+                        <div class="d-flex justify-content-center gap-2 mb-2">
+                            <span class="text-danger fw-bold">$3.89</span>
+                            <span class="text-muted text-decoration-line-through small">$4.99</span>
                         </div>
+                        <h6 class="mb-3">Raspberry Cake</h6>
+                        <button class="btn btn-dark btn-sm add-to-cart " data-name="Coffee Latte" data-price="3.89"
+                            data-image="./image/sweeting1.jpg">
+                            🛒 Add to Cart
+                        </button>
                     </div>
                 </div>
 
                 <div class="col-6 col-md-3">
-                    <div class="product-card">
-                        <div class="position-relative">
-                            <span class="badge bg-danger position-absolute top-0 start-0 m-2">-20%</span>
-                            <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=400&h=400&fit=crop"
-                                alt="Chocolate Cake" class="w-100 product-img">
+                    <div class="product-card featured p-3 text-center border rounded shadow-sm position-relative">
+                        <span class="badge bg-danger position-absolute top-0 start-0 m-2">-22%</span>
+                        <div class="product-image-wrapper mb-3 rounded overflow-hidden">
+                            <img src="image/sweeting3.jpg" alt="Coffee Latte" class="product-image img-fluid w-100"
+                                style="height: 300px; object-fit: cover;">
                         </div>
-                        <div class="p-3">
-                            <div class="d-flex gap-2 mb-2">
-                                <span class="text-danger fw-bold">$7.19</span>
-                                <span class="text-muted text-decoration-line-through small">$8.99</span>
-                            </div>
-                            <h6 class="mb-2">Molten Chocolate Cake</h6>
+                        <div class="d-flex justify-content-center gap-2 mb-2">
+                            <span class="text-danger fw-bold">$3.89</span>
+                            <span class="text-muted text-decoration-line-through small">$4.99</span>
                         </div>
+                        <h6 class="mb-3">chocolate Cake</h6>
+                        <button class="btn btn-dark btn-sm add-to-cart " data-name="Coffee Latte" data-price="3.89"
+                            data-image="image/sweeting3.jpg">
+                            🛒 Add to Cart
+                        </button>
                     </div>
                 </div>
 
                 <div class="col-6 col-md-3">
-                    <div class="product-card">
-                        <div class="position-relative">
-                            <span class="badge bg-danger position-absolute top-0 start-0 m-2">-25%</span>
-                            <img src="https://images.unsplash.com/photo-1501443762994-82bd5dace89a?w=400&h=400&fit=crop"
-                                alt="Gelato" class="w-100 product-img">
+                    <div class="product-card featured p-3 text-center border rounded shadow-sm position-relative">
+                        <span class="badge bg-danger position-absolute top-0 start-0 m-2">-22%</span>
+                        <div class="product-image-wrapper mb-3 rounded overflow-hidden">
+                            <img src="./image/sweeting2.jpg" alt="Coffee Latte" class="product-image img-fluid w-100"
+                                style="height: 300px; object-fit: cover;">
                         </div>
-                        <div class="p-3">
-                            <div class="d-flex gap-2 mb-2">
-                                <span class="text-danger fw-bold">$4.49</span>
-                                <span class="text-muted text-decoration-line-through small">$5.99</span>
-                            </div>
-                            <h6 class="mb-2">Artisan Gelato Selection</h6>
+                        <div class="d-flex justify-content-center gap-2 mb-2">
+                            <span class="text-danger fw-bold">$3.89</span>
+                            <span class="text-muted text-decoration-line-through small">$4.99</span>
                         </div>
+                        <h6 class="mb-3">Strawberry cake</h6>
+                        <button class="btn btn-dark btn-sm add-to-cart " data-name="Coffee Latte" data-price="3.89"
+                            data-image="./image/sweet-cart.jpeg">
+                            🛒 Add to Cart
+                        </button>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="products-section py-5">
+    <section class="food-section">
         <div class="container">
-            <div class="d-flex justify-content-between align-items-center mb-4">
-                <h2 class="fw-bold">Premium Beverages 🍷</h2>
-                <a href="#" class="text-decoration-none text-dark fw-semibold">View All</a>
-            </div>
-
-            <div class="row g-4">
-                <div class="col-6 col-md-3">
-                    <div class="product-card">
-                        <div class="position-relative">
-                            <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=400&h=400&fit=crop"
-                                alt="Red Wine" class="w-100 product-img">
-                        </div>
-                        <div class="p-3">
-                            <div class="d-flex gap-2 mb-2">
-                                <span class="text-dark fw-bold">$45.00</span>
-                            </div>
-                            <h6 class="mb-2">Premium Red Wine</h6>
-                        </div>
-                    </div>
+            <div class="row align-items-center">
+                <div class="col-lg-6 food-text mb-4 mb-lg-0">
+                    <h2>We Make Everything By Hand With The Best Possible Ingredients.</h2>
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam et purus a odio finibus bibendum
+                        in sit amet leo.
+                        Mauris feugiat erat tellus. Far far away, behind the word mountains, far from the countries
+                        Vokalia and Consonantia,
+                        there live the blind texts.
+                    </p>
+                    <ul>
+                        <li>Etiam sed dolor ac diam volutpat.</li>
+                        <li>Erat volutpat aliquet imperdiet.</li>
+                        <li>Purus a odio finibus bibendum.</li>
+                    </ul>
+                    <button class="btn btn-learn mt-3">Learn More</button>
                 </div>
-
-                <div class="col-6 col-md-3">
-                    <div class="product-card">
-                        <div class="position-relative">
-                            <img src="https://images.unsplash.com/photo-1560512823-829485b8bf24?w=400&h=400&fit=crop"
-                                alt="Cocktail" class="w-100 product-img">
-                        </div>
-                        <div class="p-3">
-                            <div class="d-flex gap-2 mb-2">
-                                <span class="text-dark fw-bold">$12.00</span>
-                            </div>
-                            <h6 class="mb-2">Signature Cocktails</h6>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-6 col-md-3">
-                    <div class="product-card">
-                        <div class="position-relative">
-                            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&h=400&fit=crop"
-                                alt="Coffee" class="w-100 product-img">
-                        </div>
-                        <div class="p-3">
-                            <div class="d-flex gap-2 mb-2">
-                                <span class="text-dark fw-bold">$4.50</span>
-                            </div>
-                            <h6 class="mb-2">Espresso & Coffee</h6>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-6 col-md-3">
-                    <div class="product-card">
-                        <div class="position-relative">
-                            <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400&h=400&fit=crop"
-                                alt="Fresh Juice" class="w-100 product-img">
-                        </div>
-                        <div class="p-3">
-                            <div class="d-flex gap-2 mb-2">
-                                <span class="text-dark fw-bold">$6.00</span>
-                            </div>
-                            <h6 class="mb-2">Fresh Squeezed Juice</h6>
-                        </div>
+                <div class="col-lg-6">
+                    <div class="food-images">
+                        <img src="./image/cart1.jpeg" alt="Cake">
+                        <img src="./image/s-slide3.jpg" alt="Pizza">
+                        <img src="./image/section1-cart8.jpeg" alt="Snacks">
+                        <img src="./image/section1-cart9.jpg" alt="Salad">
                     </div>
                 </div>
             </div>
         </div>
-    </section>
+    </section> <!-- end -->
+    <div class="container py-5">
+        <h2 class="section-title">VAI RAIL</h2>
+        <div class="row g-4">
+            <div class="col-lg-3 col-md-6">
+                <div class="dish-card">
+                    <div class="dish-image-wrapper">
+                        <img src="image/sweeting1.jpg" alt="Fresh and Health Salad" class="dish-image">
+                    </div>
+                    <h3 class="dish-name">CAKES</h3>
+                    <div class="rating">
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <span>4.6 reviews</span>
+                    </div>
+                    <div class="price-wrapper">
+                        <span class="dish-price">$10.23</span>
+                        <button class="add-btn">
+                            <i class="bi bi-cart-plus"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="dish-card active">
+                    <div class="dish-image-wrapper">
+                        <img src="image/burgger.jpg" alt="Chicken Hot Pot" class="dish-image">
+                    </div>
+                    <h3 class="dish-name">BURGGER</h3>
+                    <div class="rating">
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <span>4.6 reviews</span>
+                    </div>
+                    <div class="price-wrapper">
+                        <span class="dish-price">$20.19</span>
+                        <button class="add-btn">
+                            <i class="bi bi-cart-plus"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="dish-card">
+                    <div class="dish-image-wrapper">
+                        <img src="image/section1-cart5.jpg" alt="Crunchy Cashew Salad" class="dish-image">
+                    </div>
+                    <h3 class="dish-name">Ground Beef</h3>
+                    <div class="rating">
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <span>4.6 reviews</span>
+                    </div>
+                    <div class="price-wrapper">
+                        <span class="dish-price">$15.54</span>
+                        <button class="add-btn">
+                            <i class="bi bi-cart-plus"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="dish-card">
+                    <div class="dish-image-wrapper">
+                        <img src="./image/section-sille.jpg" alt="Sesame Noodles" class="dish-image">
+                    </div>
+                    <h3 class="dish-name">STACK </h3>
+                    <div class="rating">
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <span>4.6 reviews</span>
+                    </div>
+                    <div class="price-wrapper">
+                        <span class="dish-price">$10.65</span>
+                        <button class="add-btn">
+                            <i class="bi bi-cart-plus"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <section class="testimonial-section">
         <div class="container">
@@ -678,9 +524,9 @@
                                             eos labore diam.</p>
                                     </div>
                                     <div class="client-info">
-                                        <img src="https://via.placeholder.com/150/f0f0f0?text=C1" alt="Client 1">
+                                        <img src="image/client1.webp" alt="Client 1">
                                         <div>
-                                            <p class="client-name">Client Name</p>
+                                            <p class="client-name">Rose</p>
                                             <p class="client-profession">Profession</p>
                                         </div>
                                     </div>
@@ -695,10 +541,10 @@
                                             eos labore diam sed sed.</p>
                                     </div>
                                     <div class="client-info">
-                                        <img src="https://via.placeholder.com/150/3498db?text=C2" alt="Client 2">
+                                        <img src="image/client2.webp" alt="Client 2">
                                         <div>
-                                            <p class="client-name">Client Name</p>
-                                            <p class="client-profession">Profession</p>
+                                            <p class="client-name">Ronaldo</p>
+                                            <p class="client-profession">Goat </p>
                                         </div>
                                     </div>
                                 </div>
@@ -712,10 +558,10 @@
                                             eos labore diam.</p>
                                     </div>
                                     <div class="client-info">
-                                        <img src="https://via.placeholder.com/150/e74c3c?text=C3" alt="Client 3">
+                                        <img src="image/client3.webp" alt="Client 3">
                                         <div>
-                                            <p class="client-name">Client Name</p>
-                                            <p class="client-profession">Profession</p>
+                                            <p class="client-name">Messi</p>
+                                            <p class="client-profession">8 - 2</p>
                                         </div>
                                     </div>
                                 </div>
@@ -733,10 +579,10 @@
                                             eos labore diam.</p>
                                     </div>
                                     <div class="client-info">
-                                        <img src="https://via.placeholder.com/150/2ecc71?text=C4" alt="Client 4">
+                                        <img src="image/client4.webp" alt="Client 4">
                                         <div>
-                                            <p class="client-name">Another Client</p>
-                                            <p class="client-profession">Designer</p>
+                                            <p class="client-name">Neymar</p>
+                                            <p class="client-profession">Attacking Midfield</p>
                                         </div>
                                     </div>
                                 </div>
@@ -749,10 +595,10 @@
                                             quality!</p>
                                     </div>
                                     <div class="client-info">
-                                        <img src="https://via.placeholder.com/150/9b59b6?text=C5" alt="Client 5">
+                                        <img src="image/client6.jpeg" alt="Client 5">
                                         <div>
-                                            <p class="client-name">Key User</p>
-                                            <p class="client-profession">Manager</p>
+                                            <p class="client-name">Janie</p>
+                                            <p class="client-profession">Dancer</p>
                                         </div>
                                     </div>
                                 </div>
@@ -764,10 +610,10 @@
                                         <p>Another great review! This structure allows for easy expansion.</p>
                                     </div>
                                     <div class="client-info">
-                                        <img src="https://via.placeholder.com/150/f39c12?text=C6" alt="Client 6">
+                                        <img src="image/client7.webp" alt="Client 6">
                                         <div>
-                                            <p class="client-name">New Client</p>
-                                            <p class="client-profession">Engineer</p>
+                                            <p class="client-name">Jisoo</p>
+                                            <p class="client-profession">Dancer</p>
                                         </div>
                                     </div>
                                 </div>
@@ -778,8 +624,81 @@
 
             </div>
         </div>
-    </section>
+    </section><!-- end client comment-->
 
+
+    <div class="container py-5">
+        <div class="text-center mb-5">
+            <h2 class="section-title text-warning">Team Members</h2>
+            <h1 class="section-subtitle">Our Master Chefs</h1>
+        </div>
+
+        <div class="row g-4">
+            <!-- Chef 1 -->
+            <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                <div class="chef-card">
+                    <img src="image/chef4.jpg" alt="Chef 1" class="chef-img">
+                    <div>
+
+                        <p class="chef-designation">Designation</p>
+                    </div>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Chef 2 -->
+            <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                <div class="chef-card">
+                    <img src="image/cheff8.webp" alt="Chef 2" class="chef-img">
+                    <div>
+
+                        <p class="chef-designation">Designation</p>
+                    </div>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Chef 3 -->
+            <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                <div class="chef-card">
+                    <img src="image/chef9.webp" alt="Chef 3" class="chef-img">
+                    <div>
+
+                        <p class="chef-designation">Designation</p>
+                    </div>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Chef 4 -->
+            <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+                <div class="chef-card">
+                    <img src="image/chef10.webp" alt="Chef 4" class="chef-img">
+                    <div>
+
+                        <p class="chef-designation">Designation</p>
+                    </div>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div><!-- end chef-->
     <!-- Footer -->
     <footer class="bg-white border-top pt-5 pb-4">
         <div class="container">
@@ -913,11 +832,27 @@
             if (cart[index].qty <= 0) cart.splice(index, 1);
             updateCart();
         }
+        new Typed("#auto-type", {
+            strings: ["Welcome to my Restaurant website"],
+            typeSpeed: 60,
+            backSpeed: 40,
+            backDelay: 1500,
+            loop: true
+        });
+
+
     </script>
+
+
     <script src="https://unpkg.com/swiper@12/swiper-bundle.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="index.js"></script>
+
+
+
 </body>
+<!-- Auto type-->
+<script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
 
 </html>

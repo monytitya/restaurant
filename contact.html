@@ -10,9 +10,8 @@
     <link rel="stylesheet" href="https://unpkg.com/swiper@12/swiper-bundle.min.css" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://maps.app.goo.gl/Ep1GCSGpQaNjdU2FA">
     <link rel="stylesheet" href="index.css">
-
-
 </head>
 <header class="main-header bg-white sticky-top shadow-sm">
     <div class="container bg-white">
@@ -22,9 +21,7 @@
                     data-bs-target="#navbarNav">
                     <span class="navbar-toggler-icon"></span>
                 </button>
-
-                <a class="navbar-brand fw-bold fs-3" href="#">THEA SHOP</a>
-
+                <a class="navbar-brand fw-bold fs-3" href="#">Restaurant</a>
                 <div class="d-flex align-items-center gap-3 order-lg-3">
                     <button class="btn btn-link text-dark p-0 nav-icon" type="button">
                         <i class="bi bi-search fs-5"></i>
@@ -34,13 +31,10 @@
                         <span
                             class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">3</span>
                     </button>
-                    <!-- Cart Button -->
+
                     <button id="cart-btn" class="btn btn-link text-dark p-0 position-relative nav-icon" type="button">
                         <i class="bi bi-cart3 fs-5"></i>
                     </button>
-
-
-
                     <button class="btn btn-outline-dark btn-sm nav-btn"><a href="./login.html">LOGIN</a></button>
                     <button class="btn btn-dark btn-sm nav-btn"><a href="./register.html">REGISTER</a></button>
                 </div>
@@ -58,92 +52,135 @@
         </nav>
     </div>
 </header>
-
-
-<!-- main contact -->
-
-
-
-
-
-<!-- Footer -->
-<footer class="bg-white border-top pt-5 pb-4">
+<section class="py-5 bg-white">
     <div class="container">
-        <div class="row">
-            <div class="col-md-3 mb-4">
-                <h5 class="fw-bold mb-3">DELIZIOSO APP</h5>
-                <div class="qr-placeholder bg-light p-4 mb-3" style="width: 120px; height: 120px;">
-                    <div class="text-center small text-muted">QR Code</div>
+        <div class="text-center mb-5">
+            <small class="text-warning fw-semibold">MAURIS COMMODO QUIS</small>
+            <h2 class="fw-bold display-6">Contact Us</h2>
+        </div>
+
+        <div class="row g-5">
+            <div class="col-md-5">
+                <h5 class="fw-bold mb-4">Contact Info</h5>
+                <div class="d-flex align-items-start mb-3 hover-shadow p-2 rounded transition">
+                    <i class="bi bi-geo-alt text-danger fs-4 me-3"></i>
+                    <div>GVVV+VPH Sangkat, Samdech Monireth Blvd (217), Phnom Penh</div>
+                </div>
+                <div class="d-flex align-items-start mb-3 hover-shadow p-2 rounded transition">
+                    <i class="bi bi-headset text-warning fs-4 me-3"></i>
+                    <div>Call us 24/7 support<br>+855 98 276 547</div>
+                </div>
+                <div class="d-flex align-items-start mb-3 hover-shadow p-2 rounded transition">
+                    <i class="bi bi-envelope text-info fs-4 me-3"></i>
+                    <div>
+                        Taing Bunthea@email.com<br>
+
+                    </div>
+                </div>
+                <div class="d-flex align-items-start hover-shadow p-2 rounded transition">
+                    <i class="bi bi-clock text-success fs-4 me-3"></i>
+                    <div>Open Time<br>8:00 AM – 5:00 PM, Sunday: Closed</div>
                 </div>
             </div>
 
-            <div class="col-md-3 mb-4">
-                <h6 class="fw-bold mb-3">LOYALTY</h6>
-                <ul class="list-unstyled">
-                    <li class="mb-2"><a href="#" class="text-dark text-decoration-none">Membership &
-                            Benefits</a>
-                    </li>
-                </ul>
-            </div>
-
-            <div class="col-md-3 mb-4">
-                <h6 class="fw-bold mb-3">FOLLOW US</h6>
-                <ul class="list-unstyled">
-                    <li class="mb-2"><a href="#" class="text-dark text-decoration-none"><i
-                                class="bi bi-facebook me-2"></i>Facebook</a></li>
-                    <li class="mb-2"><a href="#" class="text-dark text-decoration-none"><i
-                                class="bi bi-instagram me-2"></i>Instagram</a></li>
-                    <li class="mb-2"><a href="#" class="text-dark text-decoration-none"><i
-                                class="bi bi-tiktok me-2"></i>TikTok</a></li>
-                    <li class="mb-2"><a href="#" class="text-dark text-decoration-none"><i
-                                class="bi bi-youtube me-2"></i>Youtube</a></li>
-                </ul>
-            </div>
-
-            <div class="col-md-3 mb-4">
-                <h6 class="fw-bold mb-3">CUSTOMER SERVICES</h6>
-                <ul class="list-unstyled">
-                    <li class="mb-2"><a href="#" class="text-dark text-decoration-none">Reservation Policy</a>
-                    </li>
-                    <li class="mb-2"><a href="#" class="text-dark text-decoration-none">Privacy Policy</a></li>
-                    <li class="mb-2"><a href="#" class="text-dark text-decoration-none">FAQs & Guides</a></li>
-                    <li class="mb-2"><a href="#" class="text-dark text-decoration-none">Find a Location</a></li>
-                </ul>
+            <div class="col-md-7">
+                <form class="bg-light p-4 shadow-sm rounded">
+                    <div class="mb-3">
+                        <input type="text" class="form-control" placeholder="Your Name" required>
+                    </div>
+                    <div class="mb-3">
+                        <input type="email" class="form-control" placeholder="Your Email" required>
+                    </div>
+                    <div class="mb-3">
+                        <input type="text" class="form-control" placeholder="Subject">
+                    </div>
+                    <div class="mb-3">
+                        <textarea class="form-control" rows="4" placeholder="Your Message"></textarea>
+                    </div>
+                    <div class="text-end">
+                        <button type="submit" class="btn btn-dark px-4 py-2 fw-semibold shadow-sm">Submit</button>
+                    </div>
+                </form>
             </div>
         </div>
-
-        <div class="row mt-4">
-            <div class="col-md-6 mb-4">
-                <h6 class="fw-bold mb-3">CONTACT US</h6>
-                <ul class="list-unstyled">
-                    <li class="mb-2"><i class="bi bi-envelope me-2"></i>info@delizioso.com</li>
-                    <li class="mb-2"><i class="bi bi-telephone me-2"></i>+1 (555) 123-4567</li>
-                    <li class="mb-2"><i class="bi bi-telephone me-2"></i>+1 (555) 765-4321</li>
-                </ul>
-            </div>
-
-            <div class="col-md-6 mb-4">
-                <h6 class="fw-bold mb-3">WE ACCEPT</h6>
-                <div class="d-flex gap-2 flex-wrap">
-                    <span class="badge bg-primary">VISA</span>
-                    <span class="badge bg-warning text-dark">MASTERCARD</span>
-                    <span class="badge bg-info">AMEX</span>
-                    <span class="badge bg-success">PAYPAL</span>
-                </div>
-            </div>
-        </div>
-
-        <hr class="my-4">
-
-        <div class="text-center text-muted small">
-            <p class="mb-0">© 2025. Mao Tityamony ft Taing Bunthea.</p>
+        <div class="mt-5">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3909.100075438335!2d104.89179607486885!3d11.544678488654716!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x310950ffda237a7b%3A0xd71c551445ec7299!2sSteung%20Meanchey%20Market!5e0!3m2!1sen!2skh!4v1761880404720!5m2!1sen!2skh"
+                width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
         </div>
     </div>
-</footer>
+    <!-- Footer -->
+    <footer class="bg-white border-top pt-5 pb-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3 mb-4">
+                    <h5 class="fw-bold mb-3">DELIZIOSO APP</h5>
+                    <div class="qr-placeholder bg-light p-4 mb-3" style="width: 120px; height: 120px;">
+                        <div class="text-center small text-muted">QR Code</div>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h6 class="fw-bold mb-3">LOYALTY</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-dark text-decoration-none">Membership &
+                                Benefits</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h6 class="fw-bold mb-3">FOLLOW US</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="https://web.facebook.com/?ref=homescreenpwa&_rdc=1&_rdr#"
+                                class="text-dark text-decoration-none"><i class="bi bi-facebook me-2"></i>Facebook</a>
+                        </li>
+                        <li class="mb-2"><a href="https://www.instagram.com/" class="text-dark text-decoration-none"><i
+                                    class="bi bi-instagram me-2"></i>Instagram</a></li>
+                        <li class="mb-2"><a href="https://www.tiktok.com/foryou"
+                                class="text-dark text-decoration-none"><i class="bi bi-tiktok me-2"></i>TikTok</a></li>
+                        <li class="mb-2"><a href="https://www.youtube.com/account"
+                                class="text-dark text-decoration-none"><i class="bi bi-youtube me-2"></i>Youtube</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h6 class="fw-bold mb-3">CUSTOMER SERVICES</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-dark text-decoration-none">Reservation Policy</a>
+                        </li>
+                        <li class="mb-2"><a href="#" class="text-dark text-decoration-none">Privacy Policy</a></li>
+                        <li class="mb-2"><a href="#" class="text-dark text-decoration-none">FAQs & Guides</a></li>
+                        <li class="mb-2"><a href="#" class="text-dark text-decoration-none">Find a Location</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row mt-4">
+                <div class="col-md-6 mb-4">
+                    <h6 class="fw-bold mb-3">CONTACT US</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="bi bi-envelope me-2"></i>info@delizioso.com</li>
+                        <li class="mb-2"><i class="bi bi-telephone me-2"></i>+855 123-4567</li>
+                        <li class="mb-2"><i class="bi bi-telephone me-2"></i>+855 765-4321</li>
+                    </ul>
+                </div>
 
-
-<body>
-
-</body>
+                <div class="col-md-6 mb-4">
+                    <h6 class="fw-bold mb-3">WE ACCEPT</h6>
+                    <div class="d-flex gap-2 flex-wrap">
+                        <span class="badge bg-primary">VISA</span>
+                        <span class="badge bg-warning text-dark">MASTERCARD</span>
+                        <span class="badge bg-info">AMEX</span>
+                        <span class="badge bg-success">PAYPAL</span>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center text-muted small">
+                <p class="mb-0">© 2025. Mao Tityamony ft Taing Bunthea.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
 
 </html>
